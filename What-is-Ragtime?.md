@@ -37,7 +37,7 @@ In Ragtime, the ground truth is not a golden answer but a set of facts which hav
 
 **Facts** are key ideas defining a correct answer. These facts must contain all the essential elements for an answer to be considered correct.
 
-[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/2%20(1).png|alt=scheme]]
+[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Ragtime.png|alt=ragtime]]
 
 
 ## **Ragtime workflow**
@@ -52,7 +52,7 @@ Each fact is evaluated with one of four possible outcomes: **“OK”**, **“NO
 
 These evaluations are used to calculate the model's performance on the validation set, providing insights into the model’s quality on the specific subject represented by the dataset.
 
-![2.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/db983c29-6c45-4338-8348-5acd98e09562/e6f2e657-b3da-4520-938f-e29f28e18aef/2.png)
+[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/2%20(1).png|alt=scheme]]
 
 There is a second evaluation step called **"Chunks Evaluation,"** where we check the presence of the facts in the context provided by the RAG system to the LLM. This step helps identify the source of errors in the answers and provides insights into which part of the system needs improvement.
 
