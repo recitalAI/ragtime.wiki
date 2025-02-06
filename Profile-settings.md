@@ -50,7 +50,7 @@ The API Key Settings page in RAGtime allows users to manage API keys and variabl
 3. Enter the API key value in the "API Key Value" field.
 4. Click "ADD API KEY".
     
-    [[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Custom_API_Keys_2.png|alt=CustomAPIKeys2]]
+    [[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Custom_API_Keys_Example_2.png|alt=CustomAPIKeysExample2]]
     
 
 ### Managing API Keys
