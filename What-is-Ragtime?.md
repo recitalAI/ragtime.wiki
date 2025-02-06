@@ -18,7 +18,7 @@ In Ragtime, a *RAG* is made of, optionally, a *Retriever*, and always, a *Large 
 Evaluating an LLM is not an easy task since it can generate an almost illimited number of answers to a given prompt or question, and that many answers can be right, but formulated differently. For example:
 
 ```json
-> Question: "Why is it important to drink water?"
+ Question: "Why is it important to drink water?"
 
 Here are three correct answers:
 
@@ -27,7 +27,7 @@ Answer 1: Drinking water is essential because our bodies need it to function pro
 Answer 2: Water is crucial for survival. Our bodies are made up mostly of water, and we lose it constantly through breathing, sweating, and going to the bathroom. Drinking water replaces what we lose, preventing dehydration and keeping our organs functioning properly.
 
 Answer 3: Staying hydrated by drinking water is vital for good health. Water aids digestion, maintains blood volume, lubricates joints, and helps flush out toxins from our system. Without enough water, we can feel tired, get headaches, and our overall health can suffer.
-> 
+ 
 ```
 The main idea in Ragtime is to evaluate answers returned by a RAG based on *Facts*. Indeed, it is very difficult to evaluate RAGs and/or LLMs because you cannot define a "good" answer. A LLM can return many equivalent answers expressed in different ways, making impossible a simple string comparison to determine whether an answer is right or wrong. Even though many proxies have been created, counting the number of common words like in ROUGE for instance is not very precise (see  [[HuggingFace LightEval](https://github.com/huggingface/lighteval?tab=readme-ov-file#metrics-for-generative-tasks)](https://github.com/huggingface/lighteval?tab=readme-ov-file#metrics-for-generative-tasks)).
 
