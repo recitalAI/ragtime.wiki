@@ -2,7 +2,7 @@
 
 The API Key Settings page in RAGtime allows users to manage API keys and variables necessary for experiments. This interface is for setting up access to various language models (LLMs) and custom retrievers.
 
-[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Settings_Overview.png|alt=SettingsOverview]]
+[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Settings_overview.png|alt=SettingsOverview]]
 
 ## Accessing API Key Settings
 
