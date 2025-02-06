@@ -17,6 +17,7 @@ In Ragtime, a *RAG* is made of, optionally, a *Retriever*, and always, a *Large 
 
 Evaluating an LLM is not an easy task since it can generate an almost illimited number of answers to a given prompt or question, and that many answers can be right, but formulated differently. For example:
 
+```json
 > Question: "Why is it important to drink water?"
 
 Here are three correct answers:
@@ -27,7 +28,7 @@ Answer 2: Water is crucial for survival. Our bodies are made up mostly of water,
 
 Answer 3: Staying hydrated by drinking water is vital for good health. Water aids digestion, maintains blood volume, lubricates joints, and helps flush out toxins from our system. Without enough water, we can feel tired, get headaches, and our overall health can suffer.
 > 
-
+```
 The main idea in Ragtime is to evaluate answers returned by a RAG based on *Facts*. Indeed, it is very difficult to evaluate RAGs and/or LLMs because you cannot define a "good" answer. A LLM can return many equivalent answers expressed in different ways, making impossible a simple string comparison to determine whether an answer is right or wrong. Even though many proxies have been created, counting the number of common words like in ROUGE for instance is not very precise (see  [[HuggingFace LightEval](https://github.com/huggingface/lighteval?tab=readme-ov-file#metrics-for-generative-tasks)](https://github.com/huggingface/lighteval?tab=readme-ov-file#metrics-for-generative-tasks)).
 
 LLM as Judge is also commonly used (e.g. [[Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/pdf/2306.05685)](https://arxiv.org/pdf/2306.05685) or [[Using LLM-as-a-judge for an automated and versatile evaluation](https://huggingface.co/learn/cookbook/en/llm_judge)](https://huggingface.co/learn/cookbook/en/llm_judge)), even though LLMs are used to compare the answer returned by an LLM with a ground truth. These approaches, though efficient in some cases, are difficult to verify. When the Judge is asked to return a score, it is not clear at all why this score should be 3 or 4 for instance.
