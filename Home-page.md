@@ -70,33 +70,36 @@ Note :
     2. A delete icon (trash bin) will appear.
     3. Click on the delete icon to remove the validation set.
 
-## Key Actions
+<div style="display: flex;">
+  <!-- Left Column (Image + Key Actions) -->
+  <div style="flex: 1; padding-right: 20px;">
+    <h2>Key Actions</h2>
 
-### Start Experiment
+    <h3>Start Experiment</h3>
+    <p>Click the "START EXPERIMENT" button in the top-right corner or in the sidebar to initiate a new experiment.</p>
 
-Click the "START EXPERIMENT" button in the top-right corner or in the sidebar to initiate a new experiment.
+    <h3>Create Validation Set</h3>
+    <p>Use the "CREATE VALIDATION SET" button to generate a new validation set for your experiments.</p>
 
-### Create Validation Set
+    <img src="https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Sidebar.png" alt="Sidebar" width="100%">
+  </div>
 
-Use the "CREATE VALIDATION SET" button to generate a new validation set for your experiments.
+  <!-- Right Column (Rest of the Content) -->
+  <div style="flex: 1; padding-left: 20px;">
+    <h2>Navigation</h2>
+    <p>The sidebar menu provides quick access to:</p>
+    <ul>
+      <li>Dashboard (current page)</li>
+      <li>Start experiment</li>
+      <li>Create validation set</li>
+      <li>Profile settings</li>
+      <li>Logout</li>
+    </ul>
 
-[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Sidebar.png|alt=Sidebar]]
+    <h2>Profile Settings</h2>
+    <p>Access the Profile settings to set up your API key and configure environment variables necessary for your experiments.</p>
 
-
-## Navigation
-
-The sidebar menu provides quick access to:
-
-- Dashboard (current page)
-- Start experiment
-- Create validation set
-- Profile settings
-- Logout
-
-## Profile Settings
-
-Access the Profile settings to set up your API key and configure environment variables necessary for your experiments.
-
-## Additional Information
-
-- The application's GitHub page can be accessed via the link at the bottom of the sidebar.
+    <h2>Additional Information</h2>
+    <p>The application's GitHub page can be accessed via the link at the bottom of the sidebar.</p>
+  </div>
+</div>
