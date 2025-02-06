@@ -1,6 +1,0 @@
-* [Home](https://github.com/recitalAI/ragtime/wiki)
-* [Getting started](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-* [Ragtime App](https://github.com/recitalAI/ragtime/wiki/Ragtime-User-Interface)
-  * [Home page](https://github.com/recitalAI/ragtime/wiki/Ragtime-User-Interface#home-page)
-  * [Validation sets](https://github.com/recitalAI/ragtime/wiki/Ragtime-User-Interface#creating-and-modifying-a-validation-set)
-  * [Validation sets](https://github.com/recitalAI/ragtime/wiki/Ragtime-User-Interface#creating-and-modifying-a-validation-set)
