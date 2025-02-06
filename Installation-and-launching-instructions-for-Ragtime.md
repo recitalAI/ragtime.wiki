@@ -55,6 +55,8 @@ frontend  |  INFO  Starting development server...
  DONE  Compiled successfully in 35473ms12:25:20 PM
 frontend  | 
 
+...
+
 frontend  |   App running at:
 frontend  |   - Local:   http://localhost:8080/ 
 frontend  |   - Network: unavailable
