@@ -37,7 +37,8 @@ In Ragtime, the ground truth is not a golden answer but a set of facts which hav
 
 **Facts** are key ideas defining a correct answer. These facts must contain all the essential elements for an answer to be considered correct.
 
-![Ragtime.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/db983c29-6c45-4338-8348-5acd98e09562/823543dd-114d-4ec1-aa5a-1f57a6b66d50/Ragtime.png)
+[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/2%20(1).png|alt=scheme]]
+
 
 ## **Ragtime workflow**
 
