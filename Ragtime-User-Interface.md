@@ -4,7 +4,7 @@
 
 The RAGtime home page serves as the main dashboard for managing experiments and validation sets. It provides an overview of your current validation sets and experiment results, along with quick access to key functions.
 
-# Layout
+## Layout
 
 The page is divided into two main sections:
 
