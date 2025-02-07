@@ -1,3 +1,5 @@
+# Ragtime
+
 **Ragtime** is an LLMOps framework which allows you to automatically:
 
 1. evaluate a Retrieval Augmented Generation (RAG) system
@@ -12,8 +14,6 @@ In Ragtime, a *RAG* is made of, optionally, a *Retriever*, and always, a *Large 
 
 - The *Retriever* takes a *question* in input and returns one or several *chunks* or *paragraphs* retrieved from a documents knowledge base using the question
 - A *LLM* is a text to text generator taking in input a *prompt*, made of a question and optional chunks, and returning an *Answer*
-
-## **Concept of Ragtime**
 
 Evaluating an LLM is not an easy task since it can generate an almost illimited number of answers to a given prompt or question, and that many answers can be right, but formulated differently. For example:
 
@@ -40,7 +40,7 @@ In Ragtime, the ground truth is not a golden answer but a set of facts which hav
 [[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Ragtime.png|alt=ragtime]]
 
 
-## **Ragtime workflow**
+# Using Ragtime
 
 We begin by setting the questions and their corresponding answers. The answers should be provided by an expert or someone knowledgeable in the subject to ensure that they contain all the necessary elements of a correct response.
 
