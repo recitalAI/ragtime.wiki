@@ -1,4 +1,4 @@
-To get started with Ragtime, follow these steps:
+To get started with Ragtime and start its user interface, follow these steps:
 
 **Prerequisites**
 
