@@ -121,7 +121,22 @@ There are two methods to create a validation set:
 
 - Import a JSON file
 
-[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Json_Button.png|alt=JsonButton]]    
+[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Json_Button.png|alt=JsonButton]]
+
+JSON file must have the following format:
+```
+[
+    {
+        "question": "This is a question",
+        "answer": "This is the expected answer"
+    },
+    {
+        "question": "Another question",
+        "answer": "Another expected answer"
+    },
+]
+```
+
 
 - Enter questions manually
 
