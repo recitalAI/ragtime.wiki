@@ -138,7 +138,7 @@ JSON file must have the following format:
 ```
 
 
-- Enter questions manually
+- Or enter questions manually
 
 [[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/New_Question_Button.png|alt=NewQuestionButton]]    
 
