@@ -70,5 +70,8 @@ Ensure both "ragtime" and "frontend" are running without any issues.
 
 After launching the container, open your browser and go to http://localhost:8080/
 
-You will found the login page, click simply enter and the homepage interface will appear.
-Now you are ready to use Ragtime.
+To stop the container, run `docker compose down`.
+
+## Knwown issues
+### API keys saving
+Once the image is started, connect to the platform and click "Profile settings" on the left. If the message "Error fetching API keys. Please try again." shows, then restart the image, i.e. `docker compose down` then `docker compose up` and open the application in a new tab in your browser.
