@@ -1,1 +1,1 @@
-Ragtime - [reciTAL](https://recital.ai) - 2026GillesMoyse
+Ragtime - [reciTAL](https://recital.ai) - 2026
