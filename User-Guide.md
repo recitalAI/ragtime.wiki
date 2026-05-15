@@ -123,6 +123,16 @@ There are two methods to create a validation set:
 
 [[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/Json_Button.png|alt=JsonButton]]
 
+- Or enter questions manually
+
+[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/New_Question_Button.png|alt=NewQuestionButton]]    
+
+### Method 1: Importing a JSON File
+
+1. Click on the "Import JSON" button.
+2. Select a JSON file containing Q&A pairs in the **Ragtime format**.
+3. The questions and answers will be automatically populated.
+
 JSON file must have the following format:
 ```
 [
@@ -136,17 +146,6 @@ JSON file must have the following format:
     },
 ]
 ```
-
-
-- Or enter questions manually
-
-[[https://github.com/recitalAI/ragtime/blob/main/package/doc/img/New_Question_Button.png|alt=NewQuestionButton]]    
-
-### Method 1: Importing a JSON File
-
-1. Click on the "Import JSON" button.
-2. Select a JSON file containing Q&A pairs in the **Ragtime format**.
-3. The questions and answers will be automatically populated.
 
 ### Method 2: Entering Questions Manually
 
