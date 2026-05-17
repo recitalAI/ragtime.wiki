@@ -66,5 +66,5 @@ For each QA in the expe:
 1. Call `_generate_for_qa`
     1. Call the specific generator (`AnswerGenerator`, `FactGenerator` or `EvalGenerator`) method `gen_for_qa` running the 3 steps:
         1. Generating a prompt
-        2. Sending it to the LLM
+        2. Sending it to the LLM (`LLM.generate`)
         3. Post process the answer
