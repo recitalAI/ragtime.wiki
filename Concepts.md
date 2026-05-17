@@ -57,3 +57,14 @@ These evaluations are used to calculate the model's performance on the validatio
 There is a second evaluation step called **"Chunks Evaluation,"** where we check the presence of the facts in the context provided by the RAG system to the LLM. This step helps identify the source of errors in the answers and provides insights into which part of the system needs improvement.
 
 In addition to basic performance statistics, Ragtime offers a detailed evaluation, going beyond the four standard outcomes, by explaining the differences between the facts and the ideas presented in the answers.
+
+# The Generation process
+Whether you create Answers from Questions, Facts from Answers, or Evaluation from Questions and Answers, the main steps in the Evaluation process are always the same. The following steps are executed when you run `TextGenerator.generate(expe)`:
+
+For each QA in the expe:
+
+1. Call `_generate_for_qa`
+    1. Call the specific generator (`AnswerGenerator`, `FactGenerator` or `EvalGenerator`) method `gen_for_qa` running the 3 steps:
+        1. Generating a prompt
+        2. Sending it to the LLM
+        3. Post process the answer

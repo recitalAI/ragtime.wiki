@@ -74,7 +74,13 @@ You do not need to enter any credential to login, so just click "CONNEXION".
 
 To stop the container, run `docker compose down`.
 
-Just have a look at the files stored in the `ragtime/projects/deepseek/expe` folders. In the `01. Questions` folder you will find the most basic format, with only questions and answers, from which you can create a validation set with facts.
+You can start with a simple Question / Answer file to start, having the following JSON format :
+```
+[
+    {"question": "What is the capital of France?", "answer": "Paris"},
+    {"question": "Is the Earth round or flat?", "answer": "Round"}
+]
+```
 
 
 ## Knwown issues
