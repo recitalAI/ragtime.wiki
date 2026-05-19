@@ -109,7 +109,7 @@ ans_gen.generate(expe=expe)
 expe.save_to_json(FOLDER_ANSWERS) # save the answers so that you can restart an evaluation without having to redo the whole process
 
 # Then run the evaluation - we also use mistral-small here to perform it
-eval_gen:EvalGenerator = EvalGenerator(llms=[LiteLLM(name='mistral/mistral-small-latest', prompter=EvalPrompterFR())])
+eval_gen:EvalGenerator = EvalGenerator(llms=[LiteLLM(name='mistral/mistral-small-latest', prompter=EvalPrompterFRV2())])
 eval_gen.generate(expe=expe)
 expe.save_to_json(FOLDER_EVALS)
 ```
